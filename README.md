@@ -29,3 +29,5 @@ Copy-Item deploy\_headers build\web\_headers
 The `Web Preview` GitHub Actions workflow builds the same export for every pull request. Pushes to `main` also deploy the exported `build/web` directory through GitHub Pages when the repository is configured to use Actions as the Pages source.
 
 GitHub Pages does not apply `deploy/_headers`; that file is for hosts such as Cloudflare Pages or Netlify. The current export is single-threaded, so it does not require COOP/COEP headers.
+
+See [GitHub Pages multi-version preview](docs/github-pages-multi-version.md) for notes on serving branch or commit previews alongside the current `main` deployment.
